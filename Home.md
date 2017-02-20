@@ -1,9 +1,9 @@
-1. [[What is Open Drone Monitoring?|what]]
+1. [[What is Open Drone Monitoring?|https://github.com/RReivax/ODM/wiki#what-is-open-drone-monitoring]]
 2. What is O.D.M. for?
 3. How does O.D.M. work?
 
 
-## [What is Open Drone Monitoring?](what)
+## What is Open Drone Monitoring?
 Open Drone Monitoring is a server program aiming to gather real time information about flying drones.
 
 ## What is O.D.M. for?
