@@ -1,4 +1,4 @@
-![Logo](https://lh5.googleusercontent.com/bQ-56RzLMyZSKtozRBoeYpLK0D_xaIASqeXM9KoCXo-mmhAnu2SXHJ8MSe7MNdKpWUQenoD9Vb-VO-I=w1366-h638)
+![Logo](http://i63.tinypic.com/wsurv5.jpg)
 
 1. [[What is Open Drone Monitoring?|https://github.com/RReivax/ODM/wiki#what-is-open-drone-monitoring]]
 2. [[What is O.D.M. for?|https://github.com/RReivax/ODM/wiki#what-is-odm-for]]
