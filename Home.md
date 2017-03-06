@@ -24,15 +24,18 @@ We implemented the **basic software layer** (Receiver/Dispenser) that handles:
 
 You don't have to bother with this part! If you want to know more details about the software, take a look at [[this section|https://github.com/RReivax/ODM/wiki#how-does-open-drone-monitoring-work]].
 
-Every **application** that needs real time drone positioning data can easily be added on top of the basic layer. If you want to create your own application, you can follow [this tutorial].
+Every **application** that needs real time drone positioning data can easily be added on top of the basic layer. If you want to create your own application, you can follow [this tutorial](https://github.com/RReivax/ODM/wiki/Implement-your-Application!).
 
 ![Schema 1](http://i.imgur.com/087BQ4U.png)
 
 ## How does Open Drone Monitoring work?
 Here is a detailed diagram about how the software works:
+
 ![Schema 2](http://i.imgur.com/XS3pztp.png)
+
 Multiple **threads** run simultaneously in ODM: a Receiver, a Controller, a Dispenser and several Applications. The data is processed as follow:
-1. ODM receives the drone data in JSON format. The **Receiver** handles the necessary sockets and the storage of the data in stacks (one stack/drone).
+
+1. ODM receives the drone data in **JSON** format. The **Receiver** handles the necessary sockets and the storage of the data in stacks (one stack/drone).
 2. The Receiver sends the **top data set** of each stack to the Dispenser as a [QVector](http://doc.qt.io/qt-5/qvector.html) of [QJsonObjects](http://doc.qt.io/qt-5/qjsonobject.html).    The **Controller** is just here to ensure good coordination between the different threads.
 3. The **Dispenser** updates the QVector of [QVariantMap](https://doc.qt.io/qt-5/qvariant.html#QVariantMap-typedef) **state** that corresponds to the **most recent data** available about every drone.
 4. Every **Application** can update its local copy of **state** to run every operation needed locally.
