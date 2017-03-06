@@ -1,7 +1,7 @@
 ![Logo](http://i.imgur.com/k0H7uwA.png)
 
 1. [[What is Open Drone Monitoring?|https://github.com/RReivax/ODM/wiki#what-is-open-drone-monitoring]]
-2. [[Why use Open Drone Monitoring?|https://github.com/RReivax/ODM/wiki/Home/_edit#why-use-open-drone-monitoring]]
+2. [[Why use Open Drone Monitoring?|https://github.com/RReivax/ODM/wiki#why-use-open-drone-monitoring]]
 3. [[How does Open Drone Monitoring work?|https://github.com/RReivax/ODM/wiki#how-does-open-drone-monitoring-work]]
 3. [[Examples of Applications|https://github.com/RReivax/ODM/wiki#examples-of-applications]]
 
