@@ -6,7 +6,9 @@
 3. [[Examples of Applications|https://github.com/RReivax/ODM/wiki#examples-of-applications]]
 
 ## What is Open Drone Monitoring?
-Open Drone Monitoring (ODM) is an **open source software** coded with [**Qt**](https://www.qt.io/) aiming to:
+Open Drone Monitoring (ODM) is an **open source software** under [GNU Lesser General Public License](https://www.gnu.org/licenses/lgpl-3.0.en.html) coded with [**Qt**](https://www.qt.io/).
+
+It aims to:
 + Gather **real time data** about multiple flying drones,
 + Run rather costly algorithms/operations on this data **simultaneously**.
 
@@ -29,15 +31,15 @@ Every **application** that needs real time drone positioning data can easily be 
 ![Schema 1](http://i.imgur.com/087BQ4U.png)
 
 ## How does Open Drone Monitoring work?
-Here is a detailed diagram about how the software works:
+Here is a diagram about how the software works in details:
 
-![Schema 2](http://i.imgur.com/XS3pztp.png)
+![Schema 2](http://i.imgur.com/vI0vz93.png)
 
 Multiple **threads** run simultaneously in ODM: a Receiver, a Controller, a Dispenser and several Applications. The data is processed as follow:
 
 1. ODM receives the drone data in **JSON** format. The **Receiver** handles the necessary sockets and the storage of the data in stacks (one stack/drone).
-2. The Receiver sends the **top data set** of each stack to the Dispenser as a [QVector](http://doc.qt.io/qt-5/qvector.html) of [QJsonObjects](http://doc.qt.io/qt-5/qjsonobject.html).    The **Controller** is just here to ensure good coordination between the different threads.
-3. The **Dispenser** updates the QVector of [QVariantMap](https://doc.qt.io/qt-5/qvariant.html#QVariantMap-typedef) **state** that corresponds to the **most recent data** available about every drone.
+2. The Receiver sends the **top data set** of each stack to the Dispenser as a [**QVector**](http://doc.qt.io/qt-5/qvector.html) of [**QJsonObjects**](http://doc.qt.io/qt-5/qjsonobject.html).    The **Controller** is just here to ensure good coordination between the different threads.
+3. The **Dispenser** updates the [**QVector**](http://doc.qt.io/qt-5/qvector.html) of [**QVariantMap**](https://doc.qt.io/qt-5/qvariant.html#QVariantMap-typedef) **state** that corresponds to the **most recent data** available about every drone.
 4. Every **Application** can update its local copy of **state** to run every operation needed locally.
 
 ## Examples of Applications
