@@ -53,3 +53,4 @@ You are able to configure the connecting inforamtion of your SQL server in the a
 
 
 ###Dynamic web map
+This application uses the app_jsonStream class that connects to a web server and sends the drones states. This repository's example uses a simple node.js server and a map that locates the drones using their name, latitude and longitude.
