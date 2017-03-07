@@ -43,4 +43,11 @@ Multiple **threads** run simultaneously in ODM: a Receiver, a Controller, a Disp
 ## Examples of Applications
 ###Database historic
 
+Accessing the **state** QVector will give you the last konwn position of each UAV.
+####But what if I want to work on a trajectory spread over time?
+This simple application allows you to save the state of **state** at the frequency you want in a MySQL database. Thanks to that you will be able to have all the trajectoy of one UAV, or the postition of all the UAV at a precise moment, in one single query.
+This application will need you to install **MySQL** on your server, and create a db named **odm_db**.
+You are able to configure the connecting inforamtion of your SQL server in the app_sv_bdd.h file.
+
+
 ###Dynamic web map
