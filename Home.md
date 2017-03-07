@@ -1,3 +1,5 @@
+**/!\ Project still in development: First version coming 10/03/2017**
+
 ![Logo](http://i.imgur.com/k0H7uwA.png)
 
 1. [[What is Open Drone Monitoring?|https://github.com/RReivax/ODM/wiki#what-is-open-drone-monitoring]]
