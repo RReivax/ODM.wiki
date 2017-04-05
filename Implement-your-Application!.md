@@ -65,3 +65,45 @@ Register your app in the launchAll method if you want it to be automaticly launc
 
 In this method you will configure the iteraction threw the CLI with your application and the user.
 
+        case MYAPP:
+                if(l.size() >= 2){
+                    switch (MetaEnum.keysToValue(l[1].toUpper().toLatin1())){
+                        case START:
+                            if(!appmyAppThread.isRunning()){
+                                qDebug() << "Launching MYAPP...";
+                                appmyAppThread.start();
+                            }
+                            else{
+                                qDebug() << "MYAPPis already running.";
+                            }
+                        break;
+                        case STOP:
+                            if(appmyAppThread.isRunning() ){
+                                qDebug() << "Stopping MYAPP...";
+                                this->appmyAppThread.requestInterruption();
+                            }
+                            else{
+                                qDebug() << "MYAPP is already down.";
+                            }
+                        break;
+
+                        case RESTART:
+                            if(appmyAppThread.isRunning() ){
+                                qDebug() << "Stopping MAYAPP...";
+                                this->appmyApp.closeApp();
+                                this->appmyAppThread.quit();
+                                qDebug() << "MYAPPstopped.";
+                                qDebug() << "Launching MYAPP...";
+                                this->appmyAppThread.start();
+                            }
+                            else{
+                                qDebug() << "Launching MYAPP...";
+                                appmyAppThread.start();
+                            }
+                        break;
+                    }
+                }
+                else{
+                    qDebug() << "Please specify an action (START, STOP, RESTART, SET <attribute> <value>); e.g. MAYAPP START";
+                }
+            break;
