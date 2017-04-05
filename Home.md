@@ -12,7 +12,7 @@ It aims to:
 + Gather **real time data** about multiple flying drones,
 + Run rather costly algorithms/operations on this data **simultaneously**.
 
-It works along with a **plugin** for the open source software [**Mission Planer**](http://ardupilot.org/planner/).
+It works along with this [**plugin**](https://github.com/Nereidregulus/TcpStreamPlugin/wiki) for the open source software [**Mission Planer**](http://ardupilot.org/planner/).
 This plugin transmits real time data about the drone tracked by Mission Planer to a **specified destination**.
 
 Connecting **multiple plugins** to ODM allows to run simultaneously interesting algorithms/operations on **large drone data sets**.
