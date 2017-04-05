@@ -2,7 +2,7 @@ This page will give you the basic steps to integrate your own application within
 
 ## What is an application?
 
-An application is a thread dedicated program which can process either [**real time data**] or [**saved data**].
+An application is a thread dedicated program which can process either **real time data** or **saved data**.
 
 It can be developed according to two manners: loop treatment repeat forever (like saving data each seconds), or one pass program (analysing the path of a UAV after its flight).
 
