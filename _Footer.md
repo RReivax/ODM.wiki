@@ -1,1 +1,1 @@
-Created by Oscar BLAZEJEWSKI, Patrick BORE, Robin DADE, Xavier HERMAND, Gauthier LEONARD and Arnaud PETITCOL.
+Copyright 2017 Gauthier Leonard, Xavier Hermand, Robin Dade, Oscar Blazejewski, Arnaud Petitcol
