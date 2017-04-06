@@ -18,7 +18,7 @@ The methods you have to implement are :
 + loopFct()
 + closeApp()
 
-![Schema 1](http://i.imgur.com/_______)
+![Schema 1](http://i.imgur.com/4U6OCI3.png)
 ### initApp()
 initApp() will be the first method called, its role is to initialize the component and check if everything is ready to run. If yes, it shall return true to let the application continue.
 
